@@ -1,5 +1,6 @@
 ---- to do: --------------------
 
+***- use a standard mapper
 ***- update braingames website
 
 

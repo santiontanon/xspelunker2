@@ -498,5 +498,6 @@ current_megarom_page_in_8000:       ds virtual 1
 ; CPU_turbo_r:  ds virtual 1 ; 0 no turbo-r, 1: turbo-r
 isComputer50HzOr60Hz:  ds virtual 1  ; 0: 50Hz, 1: 60Hz
 RAM_slot: ds virtual 1  ; slot where the game was inserted
+flash_mode: ds virtual 1  ; #01 ASCII16-X, #02 ASCII16 / MFR / C2
 
 end_of_ram:

@@ -42,7 +42,7 @@
   db #21, #ff, #3f, #ff  ; data/pyramid/room1000-4.tmx
   db #21, #ff, #3f, #ff  ; data/pyramid/room1000-5.tmx
   db #21, #ff, #3f, #c3  ; data/pyramid/room1001-1.tmx
-  db #21, #ff, #3f, #c7  ; data/pyramid/room1001-2.tmx
+  db #21, #ff, #3f, #c3  ; data/pyramid/room1001-2.tmx
   db #21, #ff, #3f, #c7  ; data/pyramid/room1001-3.tmx
   db #21, #ff, #3f, #c7  ; data/pyramid/room1001-4.tmx
   db #21, #ff, #21, #ff  ; data/pyramid/room1010-1.tmx
