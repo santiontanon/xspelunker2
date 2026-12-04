@@ -2,6 +2,7 @@
 
 - Code / Graphics / Music: Santiago Ontañón 
 - Beta testing: Jordi Sureda, Xavi Sorinas
+- AI use: X-Spelunker 2 is 100% hand-coded, and all graphics are all 100% hand-drawn. I used AI for help composing the music (I asked for suggestions on chord progressions and ideas for some parts, but then I wrote the final songs myself). I also used AI to help proofread, polish the English text in the game).
 
 You will need an MSX emulator to play the game on a PC, for example OpenMSX: http://openmsx.org
 
